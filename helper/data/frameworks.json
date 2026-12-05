@@ -38,7 +38,8 @@
       { "version": "2.18.0", "min_cuda": "12.5" },
       { "version": "2.19.0", "min_cuda": "12.5" },
       { "version": "2.20.0", "min_cuda": "12.5" },
-      { "version": "2.21.0", "min_cuda": "12.5" }
+      { "version": "2.21.0", "min_cuda": "12.5" },
+      { "version": "2.22.0", "min_cuda": "12.5" }
     ]
   }
 }
