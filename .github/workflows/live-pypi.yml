@@ -79,9 +79,9 @@ jobs:
           echo "::endgroup::"
 
           # Historic release: its wheels are fixed, so the answer must not move.
-          step check mediapipe==0.10.14
-          out="$("$pypilot" check mediapipe==0.10.14 2>&1)"; echo "$out"
-          grep -Eq "supported Python *: 3\.9.{1,3}3\.12" <<<"$out" || { echo "::error::mediapipe 0.10.14 should support Python 3.9-3.12"; exit 1; }
+          step check mediapipe==0.10.15
+          out="$("$pypilot" check mediapipe==0.10.15 2>&1)"; echo "$out"
+          grep -Eq "supported Python *: 3\.9.{1,3}3\.12" <<<"$out" || { echo "::error::mediapipe 0.10.15 should support Python 3.9-3.12"; exit 1; }
           echo "::endgroup::"
 
           step explain tensorflow==2.15.0 --json
