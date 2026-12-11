@@ -9,9 +9,9 @@ name: Live PyPI smoke
 # The weekly data-freshness.yml only runs check_data.py; this one also
 # exercises the built binary end to end.
 
+# The nightly schedule is off: upstream drift failed it every few days.
+# Run it by hand from the Actions tab before a release.
 on:
-  schedule:
-    - cron: "23 3 * * *" # daily 03:23 UTC
   workflow_dispatch:
 
 permissions:
