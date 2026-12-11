@@ -12,6 +12,9 @@ Exit `0` = current, `1` = stale or schema break, `2` = network error.
 If it reports anything stale, **update the tables before the code change**,
 in their own commit.
 
+A scheduled workflow (Supply chain, Data freshness, Live PyPI smoke) failing
+on its own? Follow [FIXING_CI.md](FIXING_CI.md).
+
 ### What lives in `helper/data/`
 
 | File | Holds | Authoritative source |
